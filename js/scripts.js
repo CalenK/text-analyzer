@@ -1,5 +1,10 @@
-function isEmpty(testString) {
-  return (testString.trim().length === 0)
+function isEmpty() {
+  for (let i=0; i < arguments.length; i++) {
+    if (argument[i].trim().length === 0) {
+      return true;
+    }
+  }
+  return false;
 }
 
 function wordCounter(text) {
@@ -32,7 +37,7 @@ function numberOfOccurrencesInText(word, text) {
 
 function boldPassage(word, text) {
   if (isEmpty(word) || isEmpty(text)) {
-    return 0;
+    return null;
   }
   const p = document.createElement("p");
   let textArray = text.split(" ");
